@@ -1,0 +1,32 @@
+{
+  "status": "ok",
+  "totalResults": 32,
+  "articles": [
+    {
+      "source": {
+        "id": "abc-news",
+        "name": "ABC News"
+      },
+      "author": "ABC News - Breaking News, Latest News and Videos",
+      "title": "Multiple people dead in 'devastating blast",
+      "description": null,
+      "url": "https://abcnews.go.com/US/tennessee-explosives-plant-manufacturer-explosion/story?id=126405185",
+      "urlToImage": null,
+      "publishedAt": "2025-10-10T16:08:07Z",
+      "content": null
+    },
+    {
+      "source": {
+        "id": "nbc-news",
+        "name": "NBC News"
+      },
+      "author": "David K. Li, Austin Mullen",
+      "title": "Billie Eilish violently yanked by audience member",
+      "description": "A fan at a Billie Eilish concert in Miami violently yanked the famed singer-songwriter toward the crowd, viral videos of the scary incident showed",
+      "url": "https://www.nbcnews.com/news/us-news/billie-eilish-violently-yanked-audience-member-miami-concert-rcna236869",
+      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2025-10/251010-Billie-Eilish-miami-ew-1017a-a3ae9a.jpg",
+      "publishedAt": "2025-10-10T16:05:43Z",
+      "content": "Content here"
+    }
+  ]
+}
